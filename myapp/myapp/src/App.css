@@ -1,0 +1,25 @@
+/* Add this in src/AdminUsers.css or global App.css */
+
+.dark-mode {
+  background-color: #121212 !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+.dark-mode .nav-link {
+  color: #f1f1f1 !important;
+}
+
+.dark-mode .btn-outline-danger {
+  border-color: #f44336;
+  color: #f44336;
+}
+
+.dark-mode .btn-outline-danger:hover {
+  background-color: #f44336;
+  color: #fff;
+}
